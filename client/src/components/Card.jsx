@@ -1,0 +1,1 @@
+export default function Card({ title, children, footer }){return (<div className='bg-white rounded-2xl shadow p-4'><div className='font-semibold text-lg mb-2'>{title}</div><div>{children}</div>{footer&&<div className='mt-3 text-sm text-gray-600'>{footer}</div>}</div>)}
